@@ -1,0 +1,27 @@
+SMART WAKE – BUILD APK USING YOUR GITHUB ACCOUNT
+
+Android Studio ki zaroorat nahi. GitHub Actions cloud par APK build karega.
+
+1. GitHub.com par login karo.
+2. New repository banao. Name: SmartWake
+   Public ya Private dono theek hain.
+3. Is ZIP ke andar SmartWakeNative folder ke CONTENTS upload karo
+   (build.gradle, settings.gradle, gradle.properties, app folder,
+   .github folder, README files). Folder ko extra nested level par upload mat karna.
+4. Repository ke main page par Actions tab kholo.
+5. "Build Smart Wake APK" workflow select karo.
+6. "Run workflow" par click karo.
+7. Build complete hone par green check mark wale run ko kholo.
+8. Neeche Artifacts section mein Smart-Wake-debug-APK.zip download karo.
+9. ZIP extract karke app-debug.apk Android phone par bhejo aur install karo.
+
+Agar repository upload ke baad workflow nahi dikhe:
+- Confirm karo file path exactly .github/workflows/android.yml hai.
+- Branch main honi chahiye.
+- Actions tab refresh karo.
+
+Important:
+- First build is a compile check, not proof of reliable alarm behavior on every phone.
+- APK abhi unsigned debug build hoga; apne phone par testing ke liye.
+- Android may ask to allow installation from the browser/file manager.
+- Test alarm with screen locked and after reboot before relying on it.
